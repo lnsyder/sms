@@ -1,0 +1,23 @@
+parameters:
+    app.sms.timezones:
+        - 'Australia/Melbourne'
+        - 'Australia/Sydney'
+        - 'Australia/Brisbane'
+        - 'Australia/Adelaide'
+        - 'Australia/Perth'
+        - 'Australia/Tasmania'
+        - 'Pacific/Auckland'
+        - 'Asia/Kuala_Lumpur'
+        - 'Europe/Istanbul'
+
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    App\:
+        resource: '../src/'
+        exclude:
+            - '../src/DependencyInjection/'
+            - '../src/Entity/'
+            - '../src/Kernel.php'

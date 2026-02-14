@@ -1,0 +1,6 @@
+doctrine:
+    dbal:
+        url: '%env(resolve:DATABASE_URL)%'
+        profiling: false
+        options:
+            1002: "SET time_zone = 'Australia/Melbourne'"
